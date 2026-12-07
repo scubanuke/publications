@@ -30,39 +30,39 @@
 # working sweep had silently become a published-only sweep. Paths re-taken
 # from the folder listing of that date; Project 11 added.
 
-~/OneDrive/Desktop/Projects/Temporary folder Project 0 - Cross-Project Alignment
-$HOME/mnt/Projects/Temporary folder Project 0 - Cross-Project Alignment
-$HOME/mnt/Desktop/Projects/Temporary folder Project 0 - Cross-Project Alignment
-~/OneDrive/Desktop/Projects/Temporary folder Project 1 - Democratic Safeguards
-$HOME/mnt/Projects/Temporary folder Project 1 - Democratic Safeguards
-$HOME/mnt/Desktop/Projects/Temporary folder Project 1 - Democratic Safeguards
-~/OneDrive/Desktop/Projects/Temporary folder Project 2 - AI Governance Standards Track
-$HOME/mnt/Projects/Temporary folder Project 2 - AI Governance Standards Track
-$HOME/mnt/Desktop/Projects/Temporary folder Project 2 - AI Governance Standards Track
-~/OneDrive/Desktop/Projects/Temporary folder Project 3 - Analyst's WorkBench
-$HOME/mnt/Projects/Temporary folder Project 3 - Analyst's WorkBench
-$HOME/mnt/Desktop/Projects/Temporary folder Project 3 - Analyst's WorkBench
-~/OneDrive/Desktop/Projects/Temporary folder Project 4 - Consulting Services
-$HOME/mnt/Projects/Temporary folder Project 4 - Consulting Services
-$HOME/mnt/Desktop/Projects/Temporary folder Project 4 - Consulting Services
-~/OneDrive/Desktop/Projects/Temporary folder Project 5 - Grid Operations and Energy Policy
-$HOME/mnt/Projects/Temporary folder Project 5 - Grid Operations and Energy Policy
-$HOME/mnt/Desktop/Projects/Temporary folder Project 5 - Grid Operations and Energy Policy
-~/OneDrive/Desktop/Projects/Temporary folder Project 6 - DBA-MA
-$HOME/mnt/Projects/Temporary folder Project 6 - DBA-MA
-$HOME/mnt/Desktop/Projects/Temporary folder Project 6 - DBA-MA
-~/OneDrive/Desktop/Projects/Temporary folder Project 7 - Foundational Synthesis
-$HOME/mnt/Projects/Temporary folder Project 7 - Foundational Synthesis
-$HOME/mnt/Desktop/Projects/Temporary folder Project 7 - Foundational Synthesis
-~/OneDrive/Desktop/Projects/Temporary folder Project 8 - DBA Energy Sector
-$HOME/mnt/Projects/Temporary folder Project 8 - DBA Energy Sector
-$HOME/mnt/Desktop/Projects/Temporary folder Project 8 - DBA Energy Sector
-~/OneDrive/Desktop/Projects/Temporary folder Project 9 - DBA CIKR Sectors
-$HOME/mnt/Projects/Temporary folder Project 9 - DBA CIKR Sectors
-$HOME/mnt/Desktop/Projects/Temporary folder Project 9 - DBA CIKR Sectors
-~/OneDrive/Desktop/Projects/Temporary folder Project 10 - Utility Companion Tools
-$HOME/mnt/Projects/Temporary folder Project 10 - Utility Companion Tools
-$HOME/mnt/Desktop/Projects/Temporary folder Project 10 - Utility Companion Tools
-~/OneDrive/Desktop/Projects/Temporary folder Project 11 - DBA Reference Events
-$HOME/mnt/Projects/Temporary folder Project 11 - DBA Reference Events
-$HOME/mnt/Desktop/Projects/Temporary folder Project 11 - DBA Reference Events
+~/OneDrive/Desktop/Projects/Project 0 - Cross-Project Alignment
+$HOME/mnt/Projects/Project 0 - Cross-Project Alignment
+$HOME/mnt/Desktop/Projects/Project 0 - Cross-Project Alignment
+~/OneDrive/Desktop/Projects/Project 1 - Democratic Safeguards
+$HOME/mnt/Projects/Project 1 - Democratic Safeguards
+$HOME/mnt/Desktop/Projects/Project 1 - Democratic Safeguards
+~/OneDrive/Desktop/Projects/Project 2 - AI Governance Standards Track
+$HOME/mnt/Projects/Project 2 - AI Governance Standards Track
+$HOME/mnt/Desktop/Projects/Project 2 - AI Governance Standards Track
+~/OneDrive/Desktop/Projects/Project 3 - Analyst's WorkBench
+$HOME/mnt/Projects/Project 3 - Analyst's WorkBench
+$HOME/mnt/Desktop/Projects/Project 3 - Analyst's WorkBench
+~/OneDrive/Desktop/Projects/Project 4 - Consulting Services
+$HOME/mnt/Projects/Project 4 - Consulting Services
+$HOME/mnt/Desktop/Projects/Project 4 - Consulting Services
+~/OneDrive/Desktop/Projects/Project 5 - Grid Operations and Energy Policy
+$HOME/mnt/Projects/Project 5 - Grid Operations and Energy Policy
+$HOME/mnt/Desktop/Projects/Project 5 - Grid Operations and Energy Policy
+~/OneDrive/Desktop/Projects/Project 6 - DBA-MA
+$HOME/mnt/Projects/Project 6 - DBA-MA
+$HOME/mnt/Desktop/Projects/Project 6 - DBA-MA
+~/OneDrive/Desktop/Projects/Project 7 - Foundational Synthesis
+$HOME/mnt/Projects/Project 7 - Foundational Synthesis
+$HOME/mnt/Desktop/Projects/Project 7 - Foundational Synthesis
+~/OneDrive/Desktop/Projects/Project 8 - DBA Energy Sector
+$HOME/mnt/Projects/Project 8 - DBA Energy Sector
+$HOME/mnt/Desktop/Projects/Project 8 - DBA Energy Sector
+~/OneDrive/Desktop/Projects/Project 9 - DBA CIKR Sectors
+$HOME/mnt/Projects/Project 9 - DBA CIKR Sectors
+$HOME/mnt/Desktop/Projects/Project 9 - DBA CIKR Sectors
+~/OneDrive/Desktop/Projects/Project 10 - Utility Companion Tools
+$HOME/mnt/Projects/Project 10 - Utility Companion Tools
+$HOME/mnt/Desktop/Projects/Project 10 - Utility Companion Tools
+~/OneDrive/Desktop/Projects/Project 11 - DBA Reference Events
+$HOME/mnt/Projects/Project 11 - DBA Reference Events
+$HOME/mnt/Desktop/Projects/Project 11 - DBA Reference Events
