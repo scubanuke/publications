@@ -271,6 +271,18 @@ narrative references use.
 
 ---
 
+## 14. FD — Foundational Definitions, December 2026 Edition
+
+- **Title:** FD — Foundational Definitions, December 2026 Edition
+- **Resource type:** Publication → Report
+- **Version:** December 2026 Edition
+- **Publication date:** 2026-12-09
+- **Version DOI:** `10.5281/zenodo.24983663` · **Concept DOI:** `10.5281/zenodo.22181028` (shared with the August, September, October and November editions)
+- **Status:** **PUBLISHED** 8 Dec 2026 (evening), with the publication date field set to 2026-12-09, the edition date. Read from the live record the same evening: eleven files, all eleven MD5s equal to the mirror and the production renders. Eleven files: front matter, nine instruments (FD-AX v0.6 new as the ninth member, issued for comment), and FD-REG v0.56 as a dated companion. The form fields and file MD5s are in `ZENODO_DEPOSITS_BATCH_7.md`. The mirror is at `fd/december-2026-edition/`.
+- **Supersedes as current:** the November 2026 Edition (`10.5281/zenodo.23401272`), which is not withdrawn and remains citable for what it contains.
+
+---
+
 ## Reconciliation re-versions (post-conformance)
 
 These deposits carry content the reconciliation **changed**, so each needs a **new version** published
@@ -338,3 +350,7 @@ exported once, uploaded to the reserved deposits, and published.
 **21 November 2026 (evening).** CIKR Edition 2 published in four records, the collections first and the Edition 1 record last: Lifelines 10.5281/zenodo.24428021 (concept 24428020, 37 files), Public Safety and Government 10.5281/zenodo.24428031 (concept 24428030, 44 files), Industry and Economy 10.5281/zenodo.24428038 (concept 24428037, 50 files), and CIKR Design Basis Examples, Edition 2 10.5281/zenodo.24427984 under concept 10.5281/zenodo.23863985 (32 files, the latest version). Before publication, every file on Zenodo was checked against Project 0's `Edition_2_Freeze_Index` v0.2 by name and MD5. Mirror at `cikr/edition-2/` to follow.
 
 **27 November 2026.** *Governing Generative AI in Critical Infrastructure Control* v0.9, the first public version, posted for comment, published by the author as a working paper: version DOI 10.5281/zenodo.24515264, concept DOI 10.5281/zenodo.24515263, CC BY 4.0, one file. Mirrored at `papers/Governing_Generative_AI_in_Critical_Infrastructure_Control.pdf`, byte-identical to the Zenodo file (md5 `f717c8c2d2d20c2fbc09a73dbf855c68`, 482,919 bytes), with a new index group "the regime document" and a MANIFEST row. Held by Project 2.
+
+**8 December 2026.** Version DOI 10.5281/zenodo.24983663 reserved by the author on the New Version draft of the FD edition record, for *FD — Foundational Definitions, December 2026 Edition*, dated 9 December 2026. Eleven files staged at `fd/december-2026-edition/` and listed in `ZENODO_DEPOSITS_BATCH_7.md`. Not yet published; do not link the DOI as live until it is.
+
+**8 December 2026 (evening).** *FD — Foundational Definitions, December 2026 Edition* published by the author: version DOI 10.5281/zenodo.24983663, concept DOI 10.5281/zenodo.22181028, publication date 2026-12-09. Eleven files, checked against the mirror at `fd/december-2026-edition/` by MD5: all match. The record's Version field reads "v0.2" where the form called for "December 2026 Edition"; a metadata edit, not a new version, corrects it.
