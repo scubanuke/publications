@@ -337,6 +337,11 @@ publish. Record the new version DOI in the table below.
 | **CIKR Design Basis Reference Events: Lifelines, Edition 2 — first deposit — PUBLISHED 21 Nov 2026** | 10.5281/zenodo.24428021 | 10.5281/zenodo.24428020 |
 | **CIKR Design Basis Reference Events: Public Safety and Government, Edition 2 — first deposit — PUBLISHED 21 Nov 2026** | 10.5281/zenodo.24428031 | 10.5281/zenodo.24428030 |
 | **CIKR Design Basis Reference Events: Industry and Economy, Edition 2 — first deposit — PUBLISHED 21 Nov 2026** | 10.5281/zenodo.24428038 | 10.5281/zenodo.24428037 |
+| **CIKR Design Basis Examples, Edition 3 — new version of the Edition 1 record — PUBLISHED 10 Dec 2026, 39 files** | 10.5281/zenodo.25049997 | 10.5281/zenodo.23863985 |
+| **CIKR Design Basis Reference Events: Lifelines, Edition 3 — new version — PUBLISHED 10 Dec 2026, 59 files** | 10.5281/zenodo.25050423 | 10.5281/zenodo.24428020 |
+| **CIKR Design Basis Reference Events: Public Safety and Government, Edition 3 — new version — PUBLISHED 10 Dec 2026, 45 files** | 10.5281/zenodo.25050441 | 10.5281/zenodo.24428030 |
+| **CIKR Design Basis Reference Events: Industry and Economy, Edition 3 — new version — PUBLISHED 10 Dec 2026, 50 files** | 10.5281/zenodo.25050466 | 10.5281/zenodo.24428037 |
+| **CIKR Design Basis Reference Events: Nuclear Reactors, Materials and Waste, Edition 3 — first deposit — PUBLISHED 10 Dec 2026, 19 files** | 10.5281/zenodo.25050599 | 10.5281/zenodo.25050598 |
 
 Once the version DOIs are reserved, the citation block goes into each Word source, the PDFs are
 exported once, uploaded to the reserved deposits, and published.
@@ -354,3 +359,5 @@ exported once, uploaded to the reserved deposits, and published.
 **8 December 2026.** Version DOI 10.5281/zenodo.24983663 reserved by the author on the New Version draft of the FD edition record, for *FD — Foundational Definitions, December 2026 Edition*, dated 9 December 2026. Eleven files staged at `fd/december-2026-edition/` and listed in `ZENODO_DEPOSITS_BATCH_7.md`. Not yet published; do not link the DOI as live until it is.
 
 **8 December 2026 (evening).** *FD — Foundational Definitions, December 2026 Edition* published by the author: version DOI 10.5281/zenodo.24983663, concept DOI 10.5281/zenodo.22181028, publication date 2026-12-09. Eleven files, checked against the mirror at `fd/december-2026-edition/` by MD5: all match. The record's Version field reads "v0.2" where the form called for "December 2026 Edition"; a metadata edit, not a new version, corrects it.
+
+**10 December 2026.** CIKR Edition 3 published by the author in five records, the collections first and the Edition 1 record last: Nuclear Reactors, Materials and Waste 10.5281/zenodo.25050599 (a new record, concept 10.5281/zenodo.25050598, 19 files), Lifelines 10.5281/zenodo.25050423 (59 files), Public Safety and Government 10.5281/zenodo.25050441 (45 files), Industry and Economy 10.5281/zenodo.25050466 (50 files), and CIKR Design Basis Examples, Edition 3 10.5281/zenodo.25049997 under concept 10.5281/zenodo.23863985 (39 files, the latest version). Each new version carries its Edition 2 files forward except the seven Edition 3 supersedes. Before publication, every draft was checked against Project 0's `Edition_3_Freeze_Index` v0.2 by name and MD5. The mirror is at `cikr/edition-3/`: all 212 files the five records hold, flat, as `cikr/edition-2/` is, each byte-identical to its Zenodo file. The record list is in Project 0's `CIKR_Edition_3_Freeze_Manifest` v0.6.
