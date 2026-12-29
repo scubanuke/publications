@@ -2,27 +2,27 @@ series,file,title,version,drive_id,bytes,url
 dba-en,DBA-EN_Series_Introduction.pdf,DBA-EN Series Introduction,v0.6,1W9OlluogFWIyjuoMFCDHDFoCsWFjQizX,270791,https://scubanuke.github.io/publications/dba-en/DBA-EN_Series_Introduction.pdf
 dba-en,DBA-EN-SF_Energy_Sector_Framework.pdf,DBA-EN-SF: Energy Sector Framework,v0.19,1n8lexGm6Im7m2KO2YlshmEWcYXHEphGP,398493,https://scubanuke.github.io/publications/dba-en/DBA-EN-SF_Energy_Sector_Framework.pdf
 dba-en,DBA-ES_Sector_Framework.pdf,DBA-ES Sector Framework,v0.8,1aG_b1OK-KVnpzvqgjRyxVscvy_pjqAKV,251791,https://scubanuke.github.io/publications/dba-en/DBA-ES_Sector_Framework.pdf
-dba-en,DBA-ES-HY-FC1_Hydroelectric_Storage.pdf,DBA-ES-HY-FC1: Large Hydroelectric Storage,v0.4,1lZ6cW8IswgR26gNn2nGw4Mw3MlEYdDNh,263235,https://scubanuke.github.io/publications/dba-en/DBA-ES-HY-FC1_Hydroelectric_Storage.pdf
-dba-en,DBA-ES-TX-FC2_EHV_Substation.pdf,DBA-ES-TX-FC2: EHV Transmission Substation,v0.1,1qhl49bJMPZOOERGvlbnRpDaTXprQCTwa,205075,https://scubanuke.github.io/publications/dba-en/DBA-ES-TX-FC2_EHV_Substation.pdf
-dba-en,DBA-ES-TX-FC3_HVDC_Interconnect.pdf,DBA-ES-TX-FC3: HVDC Interconnect,v0.1,1LE8u-fFlCDJSJYm5mKHRoak9ypuyO5Ah,213400,https://scubanuke.github.io/publications/dba-en/DBA-ES-TX-FC3_HVDC_Interconnect.pdf
-dba-en,DBA-ES-GC-FC4_Compressor_Station.pdf,DBA-ES-GC-FC4: Gas-Electric Cascade Compressor Station,v0.2,,287185,https://scubanuke.github.io/publications/dba-en/DBA-ES-GC-FC4_Compressor_Station.pdf
-dba-en,DBA-ES-DI-FC5_Distribution_Edge_Generation.pdf,DBA-ES-DI-FC5: Distribution Substation with Edge Generation,v0.1 DB layer only,1NZreyGDVZBuWZnlkdFr7aLxwCckn1IZV,170523,https://scubanuke.github.io/publications/dba-en/DBA-ES-DI-FC5_Distribution_Edge_Generation.pdf
-dba-en,DBA-ES-CntlCo_Control_Company.pdf,DBA-ES-CntlCo: Control-Company Functional Class,v0.1 DB layer only,1l6B8VAeqPITD_UhPuQO0ApixmTlmfcwO,225713,https://scubanuke.github.io/publications/dba-en/DBA-ES-CntlCo_Control_Company.pdf
-dba-en,DBA-ES-GN-FC6_Coal_Generation.pdf,DBA-ES-GN-FC6: Coal-Fired Generation,v0.1,1CPdrBhJj-ufWYhdEqStOj3D8erHzN2xO,174185,https://scubanuke.github.io/publications/dba-en/DBA-ES-GN-FC6_Coal_Generation.pdf
-dba-en,DBA-ES-GN-FC7_Oil_Fired_Generation.pdf,DBA-ES-GN-FC7: Oil-Fired Generation and Peakers,v0.1,1xLjgseOUn8I30iIsn2NohzbDIV1EQtQf,178816,https://scubanuke.github.io/publications/dba-en/DBA-ES-GN-FC7_Oil_Fired_Generation.pdf
-dba-en,DBA-ES-GN-FC8_Renewable_Generation_BESS.pdf,DBA-ES-GN-FC8: Renewable Generation and BESS,v0.1,1NgUt7SIB7jjfRpcC832tzE_k1POJ9Naj,197367,https://scubanuke.github.io/publications/dba-en/DBA-ES-GN-FC8_Renewable_Generation_BESS.pdf
+dba-en,DBA-ES-HY-FC1_Hydroelectric_Storage.pdf,DBA-ES-HY-FC1: Large Hydroelectric Storage,v0.12,1lZ6cW8IswgR26gNn2nGw4Mw3MlEYdDNh,564776,https://scubanuke.github.io/publications/dba-en/DBA-ES-HY-FC1_Hydroelectric_Storage.pdf
+dba-en,DBA-ES-TX-FC2_EHV_Substation.pdf,DBA-ES-TX-FC2: EHV Transmission Substation,v0.19,1qhl49bJMPZOOERGvlbnRpDaTXprQCTwa,555219,https://scubanuke.github.io/publications/dba-en/DBA-ES-TX-FC2_EHV_Substation.pdf
+dba-en,DBA-ES-TX-FC3_HVDC_Interconnect.pdf,DBA-ES-TX-FC3: HVDC Interconnect,v0.11,1LE8u-fFlCDJSJYm5mKHRoak9ypuyO5Ah,490641,https://scubanuke.github.io/publications/dba-en/DBA-ES-TX-FC3_HVDC_Interconnect.pdf
+dba-en,DBA-ES-GC-FC4_Compressor_Station.pdf,DBA-ES-GC-FC4: Gas-Electric Cascade Compressor Station,v0.13,,483525,https://scubanuke.github.io/publications/dba-en/DBA-ES-GC-FC4_Compressor_Station.pdf
+dba-en,DBA-ES-DI-FC5_Distribution_Edge_Generation.pdf,DBA-ES-DI-FC5: Distribution Substation with Edge Generation,v0.15,1NZreyGDVZBuWZnlkdFr7aLxwCckn1IZV,491244,https://scubanuke.github.io/publications/dba-en/DBA-ES-DI-FC5_Distribution_Edge_Generation.pdf
+dba-en,DBA-ES-CntlCo_Control_Company.pdf,DBA-ES-CntlCo: Control-Company Functional Class,v0.18,1l6B8VAeqPITD_UhPuQO0ApixmTlmfcwO,636281,https://scubanuke.github.io/publications/dba-en/DBA-ES-CntlCo_Control_Company.pdf
+dba-en,DBA-ES-GN-FC6_Coal_Generation.pdf,DBA-ES-GN-FC6: Coal-Fired Generation,v0.11,1CPdrBhJj-ufWYhdEqStOj3D8erHzN2xO,434499,https://scubanuke.github.io/publications/dba-en/DBA-ES-GN-FC6_Coal_Generation.pdf
+dba-en,DBA-ES-GN-FC7_Oil_Fired_Generation.pdf,DBA-ES-GN-FC7: Oil-Fired Generation and Peakers,v0.9,1xLjgseOUn8I30iIsn2NohzbDIV1EQtQf,426152,https://scubanuke.github.io/publications/dba-en/DBA-ES-GN-FC7_Oil_Fired_Generation.pdf
+dba-en,DBA-ES-GN-FC8_Renewable_Generation_BESS.pdf,DBA-ES-GN-FC8: Renewable Generation and BESS,v0.13,1NgUt7SIB7jjfRpcC832tzE_k1POJ9Naj,502007,https://scubanuke.github.io/publications/dba-en/DBA-ES-GN-FC8_Renewable_Generation_BESS.pdf
 dba-en,DBA-GAS_Sector_Framework.pdf,DBA-GAS Sector Framework,v1.6,,218449,https://scubanuke.github.io/publications/dba-en/DBA-GAS_Sector_Framework.pdf
-dba-en,DBA-GAS-FC1_Natural_Gas_Transmission.pdf,DBA-GAS-FC1: Natural Gas Transmission,v1.5,,309811,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC1_Natural_Gas_Transmission.pdf
-dba-en,DBA-GAS-FC2_Natural_Gas_Processing.pdf,DBA-GAS-FC2: Natural Gas Processing,v0.1,,268748,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC2_Natural_Gas_Processing.pdf
-dba-en,DBA-GAS-FC3_Underground_Storage.pdf,DBA-GAS-FC3: Underground Storage,v0.1,,225193,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC3_Underground_Storage.pdf
-dba-en,DBA-GAS-FC4_Local_Distribution.pdf,DBA-GAS-FC4: Local Distribution,v0.1,,215519,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC4_Local_Distribution.pdf
+dba-en,DBA-GAS-FC1_Natural_Gas_Transmission.pdf,DBA-GAS-FC1: Natural Gas Transmission,v1.19,,718906,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC1_Natural_Gas_Transmission.pdf
+dba-en,DBA-GAS-FC2_Natural_Gas_Processing.pdf,DBA-GAS-FC2: Natural Gas Processing,v0.8,,468786,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC2_Natural_Gas_Processing.pdf
+dba-en,DBA-GAS-FC3_Underground_Storage.pdf,DBA-GAS-FC3: Underground Storage,v0.13,,521140,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC3_Underground_Storage.pdf
+dba-en,DBA-GAS-FC4_Local_Distribution.pdf,DBA-GAS-FC4: Local Distribution,v0.11,,512223,https://scubanuke.github.io/publications/dba-en/DBA-GAS-FC4_Local_Distribution.pdf
 dba-en,DBA-GAS-UC-LNG_LNG_Terminal.pdf,DBA-GAS-UC-LNG: LNG Terminal Use Case,v1.1,,333402,https://scubanuke.github.io/publications/dba-en/DBA-GAS-UC-LNG_LNG_Terminal.pdf
 dba-en,DBA-GAS-POL_Deterrence.pdf,DBA-GAS-POL-Deterrence,v1.2,1wwJObJdgqNZRp7snU9atkmLQyT6gMxS7,325383,https://scubanuke.github.io/publications/dba-en/DBA-GAS-POL_Deterrence.pdf
 dba-en,DBA-OIL_Sector_Framework.pdf,DBA-OIL Sector Framework,v1.6,,176290,https://scubanuke.github.io/publications/dba-en/DBA-OIL_Sector_Framework.pdf
-dba-en,DBA-OIL-FC1_Petroleum_Refining.pdf,DBA-OIL-FC1: Petroleum Refining,v1.2,,146712,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC1_Petroleum_Refining.pdf
-dba-en,DBA-OIL-FC2_Offshore_Crude_Production.pdf,DBA-OIL-FC2: Offshore Crude Production,v0.1,,204145,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC2_Offshore_Crude_Production.pdf
-dba-en,DBA-OIL-FC3_Terminals_Storage.pdf,DBA-OIL-FC3: Terminals and Storage,v0.1,,208445,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC3_Terminals_Storage.pdf
-dba-en,DBA-OIL-FC4_Crude_Product_Transport.pdf,DBA-OIL-FC4: Crude and Product Transport,v0.1,,300367,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC4_Crude_Product_Transport.pdf
+dba-en,DBA-OIL-FC1_Petroleum_Refining.pdf,DBA-OIL-FC1: Petroleum Refining,v1.18,,460810,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC1_Petroleum_Refining.pdf
+dba-en,DBA-OIL-FC2_Offshore_Crude_Production.pdf,DBA-OIL-FC2: Offshore Crude Production,v0.12,,509894,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC2_Offshore_Crude_Production.pdf
+dba-en,DBA-OIL-FC3_Terminals_Storage.pdf,DBA-OIL-FC3: Terminals and Storage,v0.13,,519995,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC3_Terminals_Storage.pdf
+dba-en,DBA-OIL-FC4_Crude_Product_Transport.pdf,DBA-OIL-FC4: Crude and Product Transport,v0.11,,563231,https://scubanuke.github.io/publications/dba-en/DBA-OIL-FC4_Crude_Product_Transport.pdf
 dba-ma,DBA-MA_Introduction.pdf,DBA-MA Introduction,v1.9,1TxtRl0V2-tiqPI5tWePR8L-u5a0fzeqh,123145,https://scubanuke.github.io/publications/dba-ma/DBA-MA_Introduction.pdf
 dba-ma,DBA-MA_ONG_Series_Introduction.pdf,DBA-MA ONG Series Introduction,v1.0 FINAL,1BPDU3PlLUw0M2tIJU2LtTwvvg8HdrXCY,236661,https://scubanuke.github.io/publications/dba-ma/DBA-MA_ONG_Series_Introduction.pdf
 dba-ma,DBA-MA-CDB_Military_Action_Communications_Design_Basis.pdf,"DBA-MA-CDB: Military Action Communications Design Basis",v0.3,,76962,https://scubanuke.github.io/publications/dba-ma/DBA-MA-CDB_Military_Action_Communications_Design_Basis.pdf
