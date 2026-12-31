@@ -53,6 +53,14 @@ Versions shown are the texts as published. Where a later working draft exists an
 | [DBA-OIL-FC3: Terminals and Storage](dba-en/DBA-OIL-FC3_Terminals_Storage.pdf) | v0.13 · public edition | The terminal as logistics bridge. Colonial Pipeline origin complex (Scenario A) and Northeast heating oil seasonal timing attack (Scenario C). |
 | [DBA-OIL-FC4: Crude and Product Transport](dba-en/DBA-OIL-FC4_Crude_Product_Transport.pdf) | v0.11 · public edition | Trunk and product pipelines. The voluntary shutdown problem. Hormuz closure as compound timing amplifier for Scenario C. |
 
+## DBA-CHEM — Chemical Sector Design Basis
+
+Facility-class design basis for chemical plants. Other chemical instruments are in the CIKR editions under `cikr/`.
+
+| Document | Version | Description |
+|---|---|---|
+| [DBA-CHEM-PR-FC1: Chemical Production and Synthesis](dba-chem/DBA-CHEM-PR-FC1_Chemical_Production_and_Synthesis.pdf) | v0.7 · public edition | The first chemical facility class: plants that make and store hazardous chemicals. |
+
 ## DBA-MA — Design Basis Accident, Military Action
 
 The parent series: nuclear design basis methodology extended to deliberate military action.
