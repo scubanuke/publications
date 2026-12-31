@@ -259,9 +259,10 @@ narrative references use.
 
 - **Title:** DBA-VC: Vendor Companion to the DBA Series — AI and Command Broker Requirements
 - **Resource type:** Publication → Technical note
-- **Version:** v0.20
-- **Publication date:** 2026-11
-- **Version DOI:** `10.5281/zenodo.24199026` · **Concept DOI:** `10.5281/zenodo.24199025`
+- **Version:** v0.25 (current); v0.20 superseded
+- **Publication date:** 2026-12-31 (v0.25); 2026-11 (v0.20)
+- **Version DOI:** `10.5281/zenodo.25574468` (v0.25) · `10.5281/zenodo.24199026` (v0.20) · **Concept DOI:** `10.5281/zenodo.24199025`
+- **v0.25:** published 31 Dec 2026 by the author as a new version under the concept, in the joint publication with CDPT, CSA, PQO, and *The July 2026 Controller Campaign*. One file, `DBA-VC_Vendor_Companion_v0_25.pdf`, 899,820 bytes, MD5 `297c3a06f47bcac8299917f2e1098997`, 59 pages. The live-record MD5 was read back the same day and equals the mirror. Its related identifiers are *references* → `10.5281/zenodo.24983663`, `10.5281/zenodo.25049997`, and `10.5281/zenodo.25570209`, and *is identical to* → the mirror. The Language field was empty at publication, where the deposit sheet says English; a metadata edit corrects it. The details below are those of v0.20.
 - **Status:** **PUBLISHED** 13 Nov 2026, a first deposit (a search of Zenodo for "DBA-VC" found no earlier record). One file, `DBA-VC_Vendor_Companion_v0_20.pdf`, 462,713 bytes, MD5 `1bc85196fd71b09ad341ba13fcc7af40`, 52 pages, US Letter, rendered by LibreOffice from the stamped master with Times New Roman taken from the author's own system and embedded. The live-record MD5 was read back and equals the mirror, whose SHA-256 `12360c8a4dc23e81d7af0f8b60ca3b299f8ed3ba93b09ce789eab7f07ee13b6f` was read from the published site after the push of 13 Nov 2026; the mirror previously held a v0.8 render of 5 Aug 2026 (263,708 bytes). The master `DBA-VC_Vendor_Companion_v0_20.docx` (Project 8, Command Broker folder) was stamped with the suggested-citation block before rendering and has no version bump, by house practice: MD5 `cccdb65017f211aac8826e48738e0f93` before the stamp, `65f796bf61e2b882d18e7a956025a7c4` after. The deposit sheet is `claude/DBA-VC_Vendor_Companion_v0_20_Zenodo_Deposit_Sheet.md` in the Project 8 library.
 - **License:** CC BY 4.0 · **Creator:** Roxey, Timothy E (ORCID `0009-0002-9482-8679`), Eclectic Technologies · **Publisher:** Eclectic Technologies, confirmed by Tim from the live record on 13 Nov 2026 · **Language:** English
 - **Related identifiers:**
@@ -281,6 +282,54 @@ narrative references use.
 - **Version DOI:** `10.5281/zenodo.24983663` · **Concept DOI:** `10.5281/zenodo.22181028` (shared with the August, September, October and November editions)
 - **Status:** **PUBLISHED** 8 Dec 2026 (evening), with the publication date field set to 2026-12-09, the edition date. Read from the live record the same evening: eleven files, all eleven MD5s equal to the mirror and the production renders. Eleven files: front matter, nine instruments (FD-AX v0.6 new as the ninth member, issued for comment), and FD-REG v0.56 as a dated companion. The form fields and file MD5s are in `ZENODO_DEPOSITS_BATCH_7.md`. The mirror is at `fd/december-2026-edition/`.
 - **Supersedes as current:** the November 2026 Edition (`10.5281/zenodo.23401272`), which is not withdrawn and remains citable for what it contains.
+
+---
+
+## 15. CDPT — Common Device Population Triggers
+
+- **Title:** CDPT: Common Device Population Triggers — A Sector-Neutral Requirement for Devices That Several Sectors Share
+- **Resource type:** Publication → Technical note
+- **Version:** v0.9
+- **Publication date:** 2026-12-31
+- **Version DOI:** `10.5281/zenodo.25570209` · **Concept DOI:** `10.5281/zenodo.25570208`
+- **Status:** **PUBLISHED** 31 Dec 2026, a first deposit, by the author, with the four other documents of the joint publication. One file, `CDPT_Common_Device_Population_Triggers_v0_9.pdf`, 299,768 bytes, MD5 `c4a5c75aa64d67bccbb76cb0bf94fb23`, 13 pages. The live-record MD5 was read back the same day and equals the mirror at `command-broker/CDPT_Common_Device_Population_Triggers.pdf`. Held by Project 2, whose deposit sheet has the full form fields.
+- **License:** CC BY 4.0 · **Creator:** Roxey, Timothy E (ORCID `0009-0002-9482-8679`), Eclectic Technologies · **Publisher:** Eclectic Technologies · **Language:** English
+
+---
+
+## 16. CSA — Change-Specific Authority
+
+- **Title:** CSA: Change-Specific Authority — A Sector-Neutral Requirement That the Change Which Arrives Is the Change That Was Approved
+- **Resource type:** Publication → Technical note
+- **Version:** v0.4
+- **Publication date:** 2026-12-31
+- **Version DOI:** `10.5281/zenodo.25570334` · **Concept DOI:** `10.5281/zenodo.25570333`
+- **Status:** **PUBLISHED** 31 Dec 2026, a first deposit, by the author, with the four other documents of the joint publication. One file, `CSA_Change-Specific_Authority_v0_4.pdf`, 330,074 bytes, MD5 `b677168d182a52d821654a55f71bee1c`, 15 pages. The live-record MD5 was read back the same day and equals the mirror at `command-broker/CSA_Change-Specific_Authority.pdf`. Held by Project 2, whose deposit sheet has the full form fields.
+- **License:** CC BY 4.0 · **Creator:** Roxey, Timothy E (ORCID `0009-0002-9482-8679`), Eclectic Technologies · **Publisher:** Eclectic Technologies · **Language:** English
+
+---
+
+## 17. PQO — Protection Qualification and Operability
+
+- **Title:** PQO: Protection Qualification and Operability — A Sector-Neutral Requirement That Every Protection a Facility Relies On Is Shown Fit for the Conditions It May Meet and Shown In Service
+- **Resource type:** Publication → Technical note
+- **Version:** v0.2
+- **Publication date:** 2026-12-31
+- **Version DOI:** `10.5281/zenodo.25570440` · **Concept DOI:** `10.5281/zenodo.25570439`
+- **Status:** **PUBLISHED** 31 Dec 2026, a first deposit, by the author, with the four other documents of the joint publication. One file, `PQO_Protection_Qualification_and_Operability_v0_2.pdf`, 288,664 bytes, MD5 `2113ecfa7017cf4249f7db1278993224`, 10 pages. The live-record MD5 was read back the same day and equals the mirror at `command-broker/PQO_Protection_Qualification_and_Operability.pdf`. Held by Project 2, whose deposit sheet has the full form fields.
+- **License:** CC BY 4.0 · **Creator:** Roxey, Timothy E (ORCID `0009-0002-9482-8679`), Eclectic Technologies · **Publisher:** Eclectic Technologies · **Language:** English
+
+---
+
+## 18. DBA-W-RE-1 — The July 2026 Controller Campaign
+
+- **Title:** DBA-W-RE-1: The July 2026 Controller Campaign — Characterization Against the Water Sector Design Basis
+- **Resource type:** Publication → Report
+- **Version:** v1.3, public edition
+- **Publication date:** 2026-12-31
+- **Version DOI:** `10.5281/zenodo.25570592` · **Concept DOI:** `10.5281/zenodo.25570591`
+- **Status:** **PUBLISHED** 31 Dec 2026, a first deposit, by the author, with the four other documents of the joint publication. One file, `DBA-W-RE-1_July_2026_Controller_Campaign_v1_3_Public_Edition.pdf`, 559,013 bytes, MD5 `6fc04c76f91d600a1794e64306d8b325`, 32 pages. The live-record MD5 was read back the same day and equals the mirror at `cikr/DBA-W-RE-1_July_2026_Controller_Campaign.pdf`. Held by Project 11, whose deposit sheet has the full form fields.
+- **License:** CC BY 4.0 · **Creator:** Roxey, Timothy E (ORCID `0009-0002-9482-8679`), Eclectic Technologies · **Publisher:** Eclectic Technologies · **Language:** English
 
 ---
 
@@ -364,3 +413,7 @@ exported once, uploaded to the reserved deposits, and published.
 **10 December 2026.** CIKR Edition 3 published by the author in five records, the collections first and the Edition 1 record last: Nuclear Reactors, Materials and Waste 10.5281/zenodo.25050599 (a new record, concept 10.5281/zenodo.25050598, 19 files), Lifelines 10.5281/zenodo.25050423 (59 files), Public Safety and Government 10.5281/zenodo.25050441 (45 files), Industry and Economy 10.5281/zenodo.25050466 (50 files), and CIKR Design Basis Examples, Edition 3 10.5281/zenodo.25049997 under concept 10.5281/zenodo.23863985 (39 files, the latest version). Each new version carries its Edition 2 files forward except the seven Edition 3 supersedes. Before publication, every draft was checked against Project 0's `Edition_3_Freeze_Index` v0.2 by name and MD5. The mirror is at `cikr/edition-3/`: all 212 files the five records hold, flat, as `cikr/edition-2/` is, each byte-identical to its Zenodo file. The record list is in Project 0's `CIKR_Edition_3_Freeze_Manifest` v0.6.
 
 **12 December 2026.** *Governing Generative AI in Critical Infrastructure Control* v1.0, comment taken in, published by the author as a new version under concept DOI 10.5281/zenodo.24515263: version DOI 10.5281/zenodo.25125885, publication date 2026-12-12, one file (`Governing_Generative_AI_in_Critical_Infrastructure_Control_Master_Draft_v1_0.pdf`, 149 pages). Mirrored at `papers/Governing_Generative_AI_in_Critical_Infrastructure_Control.pdf`, replacing v0.9, byte-identical to the Zenodo file (md5 `0d17dfdcdacd124da884978df24a242c`, 1,167,183 bytes). The index card and MANIFEST row move to v1.0, and the v0.9 pin stays on the card. Held by Project 2.
+
+**31 December 2026.** Six records published by the author and read back from the live records the same day: CDPT v0.9 (10.5281/zenodo.25570209), CSA v0.4 (10.5281/zenodo.25570334), PQO v0.2 (10.5281/zenodo.25570440), *The July 2026 Controller Campaign* v1.3, public edition (10.5281/zenodo.25570592), *Vendor Companion* v0.25 (10.5281/zenodo.25574468), and *Governing Generative AI in Critical Infrastructure Control* v1.1. The first five are in §13 and §15 to §18.
+
+**31 December 2026.** *Governing Generative AI in Critical Infrastructure Control* v1.1, open for comment, published by the author as a new version under concept DOI 10.5281/zenodo.24515263: version DOI 10.5281/zenodo.25721903, publication date 2026-12-31, one file (`Governing_Generative_AI_in_Critical_Infrastructure_Control_Master_Draft_v1_1.pdf`, 143 pages). Mirrored at `papers/Governing_Generative_AI_in_Critical_Infrastructure_Control.pdf`, replacing v1.0, byte-identical to the Zenodo file (md5 `b6396f3567dd604913a557e2acaa1af6`, 1,120,609 bytes). The index card and MANIFEST row move to v1.1, a README row is added, and the v1.0 and v0.9 pins stay on the card. Held by Project 2.

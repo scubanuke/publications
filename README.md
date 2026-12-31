@@ -61,6 +61,14 @@ Facility-class design basis for chemical plants. Other chemical instruments are 
 |---|---|---|
 | [DBA-CHEM-PR-FC1: Chemical Production and Synthesis](dba-chem/DBA-CHEM-PR-FC1_Chemical_Production_and_Synthesis.pdf) | v0.7 · public edition | The first chemical facility class: plants that make and store hazardous chemicals. |
 
+## DBA-W — Water Sector Design Basis
+
+Reference event for the water sector, published on its own. Other water instruments are in the CIKR editions under `cikr/`.
+
+| Document | Version | Description |
+|---|---|---|
+| [DBA-W-RE-1: The July 2026 Controller Campaign](cikr/DBA-W-RE-1_July_2026_Controller_Campaign.pdf) | v1.3 · public edition · DOI [10.5281/zenodo.25570592](https://doi.org/10.5281/zenodo.25570592) | Both waves of the July 2026 campaign against industrial controllers, read back through the water sector design basis, with an annex for asset owners. Earlier versions, titled *Minnesota Water Campaign*, are in the CIKR editions and read the first wave only. |
+
 ## DBA-MA — Design Basis Accident, Military Action
 
 The parent series: nuclear design basis methodology extended to deliberate military action.
@@ -93,7 +101,10 @@ Versions shown are the texts as published. Where a later working draft exists an
 | [CB-IB Qualification Standard](command-broker/CB-IB_Qualification_Standard.pdf) | v0.6 | Command Broker / Influence Broker qualification and onboarding standard for above-Bright-Line roles. |
 | [CB-UC-1: BA Integrated Interface](command-broker/CB-UC-1_BA_Integrated_Interface.pdf) | v0.4 | Command Broker use case for Balancing Authority integrated interface operations. |
 | [CB-CT: Commissioning and Joint Training](command-broker/CB-CT_Commissioning_and_Joint_Training.pdf) | v0.6 | The commissioning-time and lifecycle procedure for standing up a Command Broker on a specific product at a facility — the vendor–AOO seam, gates, joint training, and re-qualification triggers. |
-| [DBA-VC: Vendor Companion](command-broker/DBA-VC_Vendor_Companion.pdf) | v0.20 · DOI [10.5281/zenodo.24199026](https://doi.org/10.5281/zenodo.24199026) | The vendor product-conformance companion — product-specification obligations, Bright Line architectural separation, operator independence, and the vendor-supplied artifacts an asset owner needs. |
+| [DBA-VC: Vendor Companion](command-broker/DBA-VC_Vendor_Companion.pdf) | v0.25 · DOI [10.5281/zenodo.25574468](https://doi.org/10.5281/zenodo.25574468) | The vendor product-conformance companion — product-specification obligations, Bright Line architectural separation, operator independence, and the vendor-supplied artifacts an asset owner needs. Its tenth requirement, new since v0.20, gives product form to the supplier's duties in CDPT. |
+| [CDPT: Common Device Population Triggers](command-broker/CDPT_Common_Device_Population_Triggers.pdf) | v0.9 · DOI [10.5281/zenodo.25570209](https://doi.org/10.5281/zenodo.25570209) | A sector-neutral requirement for devices that several sectors share. A trigger met on a common device population in any sector triggers every owner that operates it. |
+| [CSA: Change-Specific Authority](command-broker/CSA_Change-Specific_Authority.pdf) | v0.4 · DOI [10.5281/zenodo.25570334](https://doi.org/10.5281/zenodo.25570334) | A sector-neutral requirement that the change which arrives at a protective function is the change that was approved. |
+| [PQO: Protection Qualification and Operability](command-broker/PQO_Protection_Qualification_and_Operability.pdf) | v0.2 · DOI [10.5281/zenodo.25570440](https://doi.org/10.5281/zenodo.25570440) | A sector-neutral requirement that every protection a facility relies on is shown fit for the conditions it may meet, and shown in service. |
 
 ## DBA-UxS — Uncrewed Systems
 
@@ -110,6 +121,7 @@ Evidentiary and position papers that the design basis series draw upon.
 
 | Document | Version | Description |
 |---|---|---|
+| [Governing Generative AI in Critical Infrastructure Control](papers/Governing_Generative_AI_in_Critical_Infrastructure_Control.pdf) | v1.1 · DOI [10.5281/zenodo.25721903](https://doi.org/10.5281/zenodo.25721903) | The regime document: one governance model read against the standards and regulatory regimes that govern AI in critical infrastructure control. Open for comment. |
 | [GenAI Risk in ICS](papers/GenAI_Risk_ICS.pdf) | V29 · dated record | GenAI risk analysis for industrial control systems. Foundational evidentiary reference for the AI governance design basis across the DBA-EN series. |
 | [GenMix Optimization Whitepaper](papers/GenMix_Optimization_Whitepaper.pdf) | v0.3 | Origin of the RT_HVLLC metric. Table 1 RT_HVLLC values for all generation types. |
 | [UA Grid Defense: Cyber-Kinetic](papers/UA_Grid_Defense_Cyber_Kinetic.pdf) | v1.0 | Ukrainian grid defense analysis. Primary evidentiary anchor for DBA-ES kinetic attack scenarios. CANONICAL COPY — the one cited in published work. |
